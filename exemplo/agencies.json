@@ -1,0 +1,74 @@
+[
+  {
+    "name": "NASA",
+    "country": "USA",
+    "founded": 1958,
+    "crewed": true,
+    "launchers": true,
+    "probes": true,
+    "stations": true
+  },
+  {
+    "name": "ESA",
+    "country": "Europe",
+    "founded": 1975,
+    "crewed": false,
+    "launchers": true,
+    "probes": true,
+    "stations": true
+  },
+  {
+    "name": "ISRO",
+    "country": "India",
+    "founded": 1969,
+    "crewed": false,
+    "launchers": true,
+    "probes": true,
+    "stations": false
+  },
+  {
+    "name": "Roscosmos",
+    "country": "Russia",
+    "founded": 1992,
+    "crewed": true,
+    "launchers": true,
+    "probes": true,
+    "stations": true
+  },
+  {
+    "name": "CNSA",
+    "country": "China",
+    "founded": 1993,
+    "crewed": true,
+    "launchers": true,
+    "probes": true,
+    "stations": true
+  },
+  {
+    "name": "JAXA",
+    "country": "Japan",
+    "founded": 2003,
+    "crewed": false,
+    "launchers": true,
+    "probes": true,
+    "stations": true
+  },
+  {
+    "name": "AEB",
+    "country": "Brazil",
+    "founded": 1994,
+    "crewed": false,
+    "launchers": false,
+    "probes": false,
+    "stations": false
+  },
+  {
+    "name": "CSA",
+    "country": "Canada",
+    "founded": 1989,
+    "crewed": false,
+    "launchers": false,
+    "probes": true,
+    "stations": true
+  }
+]
